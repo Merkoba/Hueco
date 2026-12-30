@@ -11,6 +11,8 @@ When you release a new version of Hueco, push it to GitHub automatically, withou
 
 Never commit `hueco.jks`, `keystore.properties` or APK files. Every release must be signed with the same `hueco.jks`, or it won't install over the existing app.
 
+Both files are in the `hueco` folder of the private repo `madprops/keys`. If they aren't in the project root, copy them from there. If you can't reach that repo, ask the user for access. Never create a new key.
+
 ## Comments
 
 Comments are important, but only write one when it isn't clear what a function or piece of code is doing, or why.
