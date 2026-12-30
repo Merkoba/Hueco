@@ -1,0 +1,4 @@
+<!-- Debug builds may use a Hue server on the local network. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

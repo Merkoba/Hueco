@@ -1,0 +1,9 @@
+<!-- Everything has to be encrypted, except for the radio stations that don't offer it. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="true">
+        <domain>stream.tilos.hu</domain>
+        <domain>stream.lesonparisien.com</domain>
+        <domain>amoris.sknt.ru</domain>
+    </domain-config>
+</network-security-config>
