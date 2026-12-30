@@ -84,7 +84,7 @@ Git ignores both. Back them up, because Android only installs an update signed w
 
 ## How it's made
 
-Hueco is written in Kotlin with Jetpack Compose. It uses Socket.IO for the connection, Media3 for video and radio, and Coil and Telephoto for pictures. Its structure and look come from [Dusk](https://github.com/madprops/Dusk).
+Hueco is written in Kotlin with Jetpack Compose. It uses Socket.IO for the connection, Media3 for video and radio, and Coil and Telephoto for pictures.
 
 | File | What it does |
 |---|---|
