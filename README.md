@@ -82,6 +82,10 @@ The APK is written to `app/build/outputs/apk/release/`. It is unsigned unless th
 
 Git ignores both. Back them up, because Android only installs an update signed with the same key as the installed app.
 
+### Emulator
+
+Don't test on an Android emulator or virtual machine. It isn't necessary and it is too slow, especially in cloud sessions, so skip it: build the APK and try it on a real phone instead. The tests above don't need an emulator, so still run them.
+
 ## How it's made
 
 Hueco is written in Kotlin with Jetpack Compose. It uses Socket.IO for the connection, Media3 for video and radio, and Coil and Telephoto for pictures.
